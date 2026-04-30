@@ -1,0 +1,22 @@
+# Cache and runtime - DO NOT COMMIT
+.cache/
+.local/
+.venv/
+__pycache__/
+
+# Temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+*.pid
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment
+.env
+.env.local
+secrets/
